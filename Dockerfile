@@ -1,4 +1,4 @@
-FROM node:26.13.1-slim AS build
+FROM node:26.14.0-slim AS build
 
 WORKDIR /app
 COPY . .
@@ -12,7 +12,7 @@ RUN npm install --global corepack@latest \
 
 #######################################
 
-FROM node:26.13.1-alpine
+FROM node:26.14.0-alpine
 
 WORKDIR /app
 RUN rm -rf ./*
