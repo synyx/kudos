@@ -58,6 +58,6 @@
   "dependencies": {
     "drizzle-orm": "0.45.4",
     "html-to-image": "1.11.13",
-    "postgres": "3.4.9"
+    "postgres": "4.4.0"
   }
 }
